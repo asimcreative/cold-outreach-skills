@@ -1,0 +1,16 @@
+{
+  "name": "cold-outreach-skills",
+  "description": "Cold email and B2B outreach that is relevant, short, honest, lands in the inbox and stays within anti-spam law. 15 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "cold-outreach-skills",
+      "source": "./",
+      "description": "Cold email and B2B outreach that is relevant, short, honest, lands in the inbox and stays within anti-spam law. 15 skills.",
+      "category": "productivity"
+    }
+  ]
+}

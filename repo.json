@@ -1,0 +1,85 @@
+{
+  "name": "cold-outreach-skills",
+  "title": "Cold Outreach Skills",
+  "headline": "cold email and B2B outreach that is relevant, short, honest, lands in the inbox and stays within anti-spam law",
+  "description": "Cold email agent skills: prospect lists, follow-ups, deliverability",
+  "intro": "Cold Outreach Skills is a free, open-source collection of 15 agent skills for cold email and B2B outreach: defining an ideal customer profile, building a lawful prospect list, researching accounts, writing personalized first lines, subject lines and follow-up sequences, setting up SPF, DKIM and DMARC, fixing emails that go to spam, and checking CAN-SPAM, GDPR and CASL rules. Each skill is a SKILL.md file that teaches an agent the order of work, the traps and the checks for one outreach task, for founders, freelancers and sales teams. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "audience": "For founders, freelancers, agency owners and small sales teams who send their own cold email or networking messages and want replies without burning their domain or their name. You get skills that turn real customers into a target profile, build and verify a list with a recorded source for every contact, write openers from facts rather than flattery, keep sequences short and useful, set up sending domains that authenticate, handle replies and opt-outs properly, and read results without fooling yourself. The agent drafts and checks; it never sends a message, buys data or changes a live campaign without your OK.",
+  "notice": "These skills explain anti-spam and privacy rules in general terms for planning. They are not legal advice. The rules differ by country and change over time, so check the official regulator for each recipient country and talk to a qualified lawyer before sending at volume or into strict-consent regions.",
+  "accent": "#0f4c5c",
+  "category": "productivity",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "cold-email",
+    "cold-outreach",
+    "email-outreach",
+    "sales-prospecting",
+    "prospecting",
+    "lead-generation",
+    "b2b-sales",
+    "outbound-sales",
+    "email-deliverability",
+    "dmarc",
+    "email-verification",
+    "can-spam",
+    "gdpr",
+    "ideal-customer-profile",
+    "sales"
+  ],
+  "tryFirst": [
+    {
+      "problem": "Nobody replies to my cold emails. Can you fix this draft?",
+      "skill": "cold-email-writer"
+    },
+    {
+      "problem": "I don't know who I should be emailing in the first place.",
+      "skill": "ideal-customer-profile"
+    },
+    {
+      "problem": "My first lines sound generic. Make them personal without being creepy.",
+      "skill": "personal-first-line-writer"
+    },
+    {
+      "problem": "Is it legal to cold email people in the UK, the EU or Canada?",
+      "skill": "anti-spam-law-check"
+    },
+    {
+      "problem": "My outreach emails started going to spam and I do not know why.",
+      "skill": "inbox-placement-diagnosis"
+    },
+    {
+      "problem": "How many follow-ups should I send, and what do I say in them?",
+      "skill": "follow-up-sequence-planner"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is cold emailing legal?",
+      "a": "It depends mainly on where the recipient is. The US allows commercial email without prior consent if each message meets CAN-SPAM conditions such as a postal address and a working opt-out, while Canada and several EU countries require consent, and the UK treats companies and sole traders differently. Check the official regulator for each recipient country and ask a lawyer before sending at volume."
+    },
+    {
+      "q": "How many cold emails can I send per day without going to spam?",
+      "a": "There is no safe number that fits every sender. It depends on the domain's age and authentication, the list quality and the mailbox provider, so start low on a warmed-up mailbox, raise volume in small steps, and stop raising it as soon as bounces, complaints or spam placement go up."
+    },
+    {
+      "q": "How many follow-up emails should I send after no reply?",
+      "a": "Many teams use three to five touches in total over a few weeks, with growing gaps and each message adding something new. Stop at once for any reply, opt-out or bounce, and treat \"not interested\" as an opt-out."
+    },
+    {
+      "q": "What is a good reply rate for cold email?",
+      "a": "There is no universal benchmark: it varies with market, offer, list quality and region, and published figures are rarely measured the same way. Compare your own segments and past campaigns on replies, positive replies and meetings, and treat small samples as hints, not proof."
+    },
+    {
+      "q": "Do I need SPF, DKIM and DMARC for cold email?",
+      "a": "Yes. Large mailbox providers publish sender requirements that include SPF and DKIM authentication and a DMARC record aligned with the From domain, and they have tightened them in recent years. Check each provider's current sender guidelines before launch."
+    },
+    {
+      "q": "Should I send cold email from my main domain?",
+      "a": "Many teams use a second domain so that a reputation problem does not affect invoices and customer mail, but it must clearly belong to the same company. Either way, set up SPF, DKIM and DMARC, warm up slowly and keep daily volume modest."
+    }
+  ]
+}

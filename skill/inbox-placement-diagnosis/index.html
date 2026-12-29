@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cold Emails Going to Spam: Deliverability Diagnosis: free agent skill | Cold Outreach Skills</title>
+<meta name="description" content="Diagnoses why cold emails land in spam, bounce or stop getting replies by checking evidence first (headers, SMTP bounce codes, postmaster data, blocklists,...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/cold-outreach-skills/skill/inbox-placement-diagnosis/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Cold Outreach Skills">
+<meta property="og:title" content="Cold Emails Going to Spam: Deliverability Diagnosis: free agent skill | Cold Outreach Skills">
+<meta property="og:description" content="Diagnoses why cold emails land in spam, bounce or stop getting replies by checking evidence first (headers, SMTP bounce codes, postmaster data, blocklists, volume, list quality, content), then fixes...">
+<meta property="og:url" content="https://asimcreative.github.io/cold-outreach-skills/skill/inbox-placement-diagnosis/">
+<meta property="og:image" content="https://asimcreative.github.io/cold-outreach-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cold Outreach Skills: 15 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/cold-outreach-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f4c5c'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/cold-outreach-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Cold Emails Going to Spam: Deliverability Diagnosis","name":"Cold Emails Going to Spam: Deliverability Diagnosis","description":"Diagnoses why cold emails land in spam, bounce or stop getting replies by checking evidence first (headers, SMTP bounce codes, postmaster data, blocklists, volume, list quality, content), then fixes the real cause and plans a paused, slower recovery. Use when someone says \"my cold emails are going to spam\", \"reply rate suddenly dropped\", \"emails bouncing\", \"domain reputation is bad\", \"my domain is blacklisted\", \"how to improve email deliverability\", or \"deliverability problem\".","url":"https://asimcreative.github.io/cold-outreach-skills/skill/inbox-placement-diagnosis/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"inbox placement diagnosis, cold-email, cold-outreach, email-outreach, sales-prospecting, prospecting","isPartOf":{"@type":"CreativeWork","name":"Cold Outreach Skills","url":"https://asimcreative.github.io/cold-outreach-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/cold-outreach-skills/skill/inbox-placement-diagnosis/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cold Outreach Skills","item":"https://asimcreative.github.io/cold-outreach-skills/"},{"@type":"ListItem","position":2,"name":"Cold Emails Going to Spam: Deliverability Diagnosis","item":"https://asimcreative.github.io/cold-outreach-skills/skill/inbox-placement-diagnosis/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Cold Outreach Skills</a> / Cold Emails Going to Spam: Deliverability Diagnosis</nav>
+<h1>Cold Emails Going to Spam: Deliverability Diagnosis</h1>
+<p>Diagnoses why cold emails land in spam, bounce or stop getting replies by checking evidence first (headers, SMTP bounce codes, postmaster data, blocklists, volume, list quality, content), then fixes the real cause and plans a paused, slower recovery. Use when someone says &quot;my cold emails are going to spam&quot;, &quot;reply rate suddenly dropped&quot;, &quot;emails bouncing&quot;, &quot;domain reputation is bad&quot;, &quot;my domain is blacklisted&quot;, &quot;how to improve email deliverability&quot;, or &quot;deliverability problem&quot;.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/cold-outreach-skills/blob/main/skills/inbox-placement-diagnosis/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 15 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills explain anti-spam and privacy rules in general terms for planning. They are not legal advice. The rules differ by country and change over time, so check the official regulator for each recipient country and talk to a qualified lawyer before sending at volume or into strict-consent regions.</p>
+<div class="layout">
+<article class="skill">
+<p>When cold email stops working, people often change the copy or buy new domains. Usually the cause is elsewhere: authentication broke, the list went bad, or complaints rose. This skill gathers evidence before guessing, finds the most likely cause, and plans a recovery that rebuilds trust. It does not help anyone hide from filters, because filters exist to protect recipients.</p>
+<h2 id="first-pause-and-collect">First, pause and collect</h2>
+<p>Ask the user to pause new cold sends from the affected mailboxes while you look. Sending more during a reputation problem makes it worse. Pausing needs their OK.</p>
+<p>Collect:</p>
+<ul><li><strong>What changed and when:</strong> reply rate by week, the date the drop started, and any change made around then (new list, new tool, new domain, DNS edit, more volume, new copy).</li><li><strong>Full headers</strong> of a recent message delivered to a test inbox the user controls, and of one that landed in spam if available.</li><li><strong>Bounce messages</strong> with their codes and text. They often say exactly why.</li><li><strong>Postmaster data</strong> from mailbox providers that offer it: domain reputation, spam rate, authentication results.</li><li><strong>Blocklist checks</strong> for the sending domain and IP.</li><li><strong>Volume per mailbox per day</strong> over the last weeks.</li><li><strong>List source and verification results</strong> for the recent batches.</li></ul>
+<h2 id="read-the-evidence">Read the evidence</h2>
+<p>Work through these in order. Stop at the first clear finding and fix it before looking further.</p>
+<ol><li><strong>Authentication.</strong> Do the headers show SPF, DKIM and DMARC passing and aligned with the From domain? A DNS edit, a new sending tool not added to SPF, or a DKIM key that was rotated or deleted from DNS commonly breaks this. Fix with <code>sending-domain-setup</code>.</li><li><strong>Bounces.</strong> Hard bounces above a small share of a batch mean the list is bad. Look at the codes: &quot;user unknown&quot; points to the list; &quot;blocked&quot; or &quot;policy&quot; points to reputation. In the status code, 4.x.x is temporary (the server may accept later), 5.1.1 usually means the mailbox does not exist, and 5.7.x usually points to policy, authentication or reputation. The text after the code often names the reason and a help page; read it before guessing. Clean the list with <code>email-address-verification</code>.</li><li><strong>Complaints.</strong> Postmaster spam rates rising, or replies saying &quot;spam&quot;, &quot;how did you get my email&quot;. The audience or the message is wrong for them. Check the list against the profile and the consent rules.</li><li><strong>Blocklists.</strong> A listing on a widely used list explains sudden widespread blocking. Each list publishes its own removal process; follow it only after the cause is fixed, or the listing returns.</li><li><strong>Volume pattern.</strong> A sudden jump in daily volume, or bursts at one time of day, looks unlike a person.</li><li><strong>Content and format.</strong> Many links, link shorteners, images, attachments, tracking on every link, or spammy wording. Usually a smaller factor than the above, but easy to fix.</li><li><strong>Engagement.</strong> Few replies and many deletions without reading tell providers the mail is unwanted. This is a list and relevance problem more than a technical one.</li></ol>
+<h2 id="common-findings-and-fixes">Common findings and fixes</h2>
+<pre><code class="language-text">Finding                                   Likely fix
+New tool sends, SPF not updated           Add it to the single SPF record, confirm dkim=pass
+Batch from a bought list, many bounces    Stop using the list, verify, rebuild from profile
+Spam complaints after new segment         Drop the segment or rewrite for relevance; check consent rules
+Listed on a blocklist                     Fix cause, then request removal through that list's process
+Volume doubled in a week                  Return to earlier volume, ramp slowly again
+Every link tracked and shortened          Plain links to the user's own domain, fewer of them</code></pre>
+<h2 id="recovery-plan">Recovery plan</h2>
+<ul><li>Keep the pause until the cause is fixed and confirmed.</li><li>Restart at a fraction of the earlier volume, sending only to the best-fit, verified contacts.</li><li>Raise volume in small steps, checking bounces, complaints and replies at each step.</li><li>Keep normal, wanted mail flowing from the domain (replies to real conversations).</li><li>Recovery takes weeks, not days. Say so, so the user does not panic and switch domains.</li></ul>
+<h2 id="what-not-to-do">What not to do</h2>
+<ul><li>Do not rotate in fresh domains to keep sending the same list. That is filter evasion, it often breaks provider terms, and the new domains will be damaged too.</li><li>Do not use text tricks to fool filters, such as hidden text, swapped characters or image-only emails.</li><li>Do not delete bounce or complaint records to make numbers look better. Those addresses go on the suppression list.</li></ul>
+<h2 id="report">Report</h2>
+<p>Give the user: the evidence checked, the most likely cause with the proof, the fix, the restart plan with volumes and dates they choose, and what to watch. Mark anything you could not check, such as postmaster data the user has no access to yet.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/cold-outreach-skills --skill inbox-placement-diagnosis</code></pre><p>Or copy the <code>skills/inbox-placement-diagnosis</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#first-pause-and-collect">First, pause and collect</a></li><li><a href="#read-the-evidence">Read the evidence</a></li><li><a href="#common-findings-and-fixes">Common findings and fixes</a></li><li><a href="#recovery-plan">Recovery plan</a></li><li><a href="#what-not-to-do">What not to do</a></li><li><a href="#report">Report</a></li></ul></div>
+<div class="box"><h2>More Cold Outreach Skills</h2><ul><li><a href="../account-research-brief/">Prospect Research Brief Before a Cold Email</a></li><li><a href="../anti-spam-law-check/">Cold Email Law Check: CAN-SPAM, GDPR, PECR and CASL</a></li><li><a href="../cold-email-writer/">Cold Email Writer for B2B Outreach</a></li><li><a href="../email-address-verification/">Email List Verification Before Cold Outreach</a></li><li><a href="../follow-up-sequence-planner/">Cold Email Follow-up Sequence Planner</a></li><li><a href="../ideal-customer-profile/">Ideal Customer Profile (ICP) for Cold Outreach</a></li><li><a href="../outreach-results-review/">Cold Email Campaign Metrics Review</a></li><li><a href="../personal-first-line-writer/">Personalized First Line and Icebreaker Writer</a></li><li><a href="../professional-network-messages/">Connection Request and Networking Message Writer</a></li><li><a href="../prospect-list-builder/">B2B Prospect List Builder</a></li><li><a href="../reply-triage/">Cold Email Reply Handling and Triage</a></li><li><a href="../sending-domain-setup/">Cold Email Domain Setup: SPF, DKIM, DMARC and Warm-up</a></li><li><a href="../subject-line-writer/">Cold Email Subject Line Writer</a></li><li><a href="../suppression-list-manager/">Unsubscribe and Do-Not-Contact Suppression List</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>
