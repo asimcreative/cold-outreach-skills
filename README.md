@@ -6,6 +6,8 @@
 
 **[Browse and search the skills on the website](https://asimcreative.github.io/cold-outreach-skills/)**
 
+If these skills save you time, a ⭐ star on GitHub helps other people find them.
+
 > **Note:** These skills explain anti-spam and privacy rules in general terms for planning. They are not legal advice. The rules differ by country and change over time, so check the official regulator for each recipient country and talk to a qualified lawyer before sending at volume or into strict-consent regions.
 
 ## Install
